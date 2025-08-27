@@ -3,16 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>School Uniform Shop</title>
+    <title>City College of Davao Uniform Shop</title>
+    
     <!-- Bootstrap CSS -->
-     <link rel="icon" type="image/png" href="./image/CCD.png" />
+    <link rel="icon" type="/image/png" href="./image/LOGO.png" />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
     <style>
       .hero {
-        background: url("./image/441498501_437056345740563_3983775866788535837_n.png")
+        background: url("./image/BACKGROUND.png")
           center/cover no-repeat;
         height: 70vh;
         display: flex;
@@ -57,22 +58,45 @@
         height: 250px;
         object-fit: cover;
       }
+
+      .navbar-brand {
+        display: flex;
+        align-items: center;
+      }
+
+      .navbar-brand img {
+        margin-right: 15px; /* Space between logo and text */
+      }
+
+      .navbar-brand div {
+        text-align: left; /* Align text to the left */
+      }
+
+      .navbar-brand h1, .navbar-brand h2 {
+        margin: 0; /* Remove default margin */
+        line-height: 1.2; /* Adjust spacing between lines */
+        color: white; /* Ensure text is white */
+      }
     </style>
   </head>
   <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
       <div class="container">
-        <a class="navbar-brand fw-bold" href="#">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
           <img
-            src="./image/306448803_148035174584079_7944033835515301558_n.jpg"
+            src="./image/LOGO.png"
             alt="Logo"
-            width="40"
-            height="40"
-            class="me-2"
+            width="70"
+            height="70"
+            class="me-3"
           />
-          City College of Davao
+          <div class="text-white">
+            <h1 style="font-size: 1.5em; margin: 0;">CITY COLLEGE OF DAVAO</h1>
+            <h2 style="font-size: 1.2em; margin: 0;">CAMPUS CLOSET</h2>
+          </div>
         </a>
+        
         <button
           class="navbar-toggler"
           type="button"
@@ -97,7 +121,7 @@
               <a class="nav-link" href="#footer">Contact</a>
             </li>
           </ul>
-          <button class="btn btn-warning ms-3">📢 Announcement</button>
+          <a href="https://web.facebook.com/share/p/16n1SqNDqB/" class="btn btn-warning ms-3" target="_blank">📢 Announcement</a>
         </div>
       </div>
     </nav>
@@ -119,7 +143,7 @@
         <div class="row align-items-center">
           <div class="col-md-6">
             <img
-              src="./image/306448803_148035174584079_7944033835515301558_n.jpg"
+              src="./image/school.jpg"
               class="img-fluid rounded shadow"
               alt="School"
             />
@@ -150,7 +174,7 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/UNIFORM.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
@@ -166,7 +190,7 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/uniform girl.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
@@ -182,7 +206,7 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/PE UNIFORM.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
@@ -197,12 +221,12 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/SIKLAB.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
               <div class="card-body text-center">
-                <h5 class="card-title">Intrams Uniform</h5>
+                <h5 class="card-title">ROTC UNIFORM</h5>
                 <p class="card-text">$30.00</p>
                 <a href="#" class="btn btn-primary">Buy Now</a>
               </div>
@@ -212,12 +236,12 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/ADVANCE OFFICER.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
               <div class="card-body text-center">
-                <h5 class="card-title">PE Uniform</h5>
+                <h5 class="card-title">ROTC ADVANCE UNIFORM</h5>
                 <p class="card-text">$30.00</p>
                 <a href="#" class="btn btn-primary">Buy Now</a>
               </div>
@@ -227,12 +251,12 @@
           <div class="col-md-4">
             <div class="card product-card shadow-sm">
               <img
-                src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+                src="./image/CV.jpg"
                 class="card-img-top"
                 alt="Uniform"
               />
               <div class="card-body text-center">
-                <h5 class="card-title">PE Uniform</h5>
+                <h5 class="card-title">CLUB SHIRTS</h5>
                 <p class="card-text">$30.00</p>
                 <a href="#" class="btn btn-primary">Buy Now</a>
               </div>
@@ -248,7 +272,7 @@
         <div class="row align-items-center">
           <div class="col-md-5 mb-4 mb-md-0">
             <img
-              src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+              src="./image/image-removebg-preview.png"
               alt="Dress Code"
               class="img-fluid rounded shadow"
             />
@@ -306,7 +330,7 @@
           </div>
           <div class="col-md-5 order-1 order-md-2 mb-4 mb-md-0">
             <img
-              src="./image/539231427_122244599990030518_3919360544512697795_n.jpg"
+              src="./image/image-removebg-preview.png"
               alt="Allowed Items"
               class="img-fluid rounded shadow"
             />
@@ -324,7 +348,7 @@
             <div class="card h-100 shadow-sm">
               <video class="card-img-top" controls poster="./image/campus1.jpg">
                 <source
-                  src="./Screen Recording 2025-08-24 023947.mp4"
+                  src="./image/campus.mp4"
                   type="video/mp4"
                 />
                 Your browser does not support the video tag.
@@ -342,7 +366,7 @@
             <div class="card h-100 shadow-sm">
               <video class="card-img-top" controls poster="./image/campus2.jpg">
                 <source
-                  src="./Screen Recording 2025-08-24 023947.mp4"
+                  src="./image/library.mp4"
                   type="video/mp4"
                 />
                 Your browser does not support the video tag.
@@ -360,7 +384,7 @@
             <div class="card h-100 shadow-sm">
               <video class="card-img-top" controls poster="./image/campus3.jpg">
                 <source
-                  src="./Screen Recording 2025-08-24 023947.mp4"
+                  src="./image/SPORTS COMPLEX.mp4"
                   type="video/mp4"
                 />
                 Your browser does not support the video tag.
@@ -377,38 +401,40 @@
         </div>
       </div>
     </section>
-<!-- ...existing code... -->
-
-    <!-- Campus Tour Section -->
-    <section class="py-5 bg-white" id="campus-tour">
-      <!-- ...existing campus tour code... -->
-    </section>
 
     <!-- Uniform Gallery Carousel Section -->
     <section class="py-5 bg-light" id="gallery">
       <div class="container">
-        <h2 class="fw-bold text-center mb-4">Uniform Gallery</h2>
+        <h2 class="fw-bold text-center mb-4">EXCLUSIVE INTRAMURALS SHIRTS</h2>
         <div id="uniformCarousel" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img src="./image/INTRAMS FRONT.jpg" class="d-block w-100 rounded shadow" alt="Boys Uniform">
+              <img src="./image/MIGHTY.png" class="d-block w-100 rounded shadow" alt="Boys Uniform">
               <div class="carousel-caption d-none d-md-block">
-                <h5>Boys Uniform</h5>
-                <p>Classic and comfortable design for boys.</p>
+                <h5>INTRAMURALS SHIRT</h5>
+                <p>EXCLUSIVE FOR CCD STUDENTS ONLY.</p>
               </div>
             </div>
             <div class="carousel-item">
-              <img src="./image/INTRAMS FRONT.jpg" class="d-block w-100 rounded shadow" alt="Girls Uniform">
+              <img src="./image/blackwhite.jpg" class="d-block w-100 rounded shadow" alt="Girls Uniform">
               <div class="carousel-caption d-none d-md-block">
-                <h5>Girls Uniform</h5>
-                <p>Elegant and durable uniform for girls.</p>
+                <h5>INTRAMURALS SHIRT</h5>
+                <p>EXCLUSIVE FOR CCD STUDENTS ONLY</p>
               </div>
             </div>
             <div class="carousel-item">
               <img src="./image/INTRAMS FRONT.jpg" class="d-block w-100 rounded shadow" alt="PE Uniform">
               <div class="carousel-caption d-none d-md-block">
-                <h5>PE Uniform</h5>
-                <p>Perfect for sports and physical activities.</p>
+                <h5>INTRAMURALS SHIRT</h5>
+                <p>EXCLUSIVE FOR CCD STUDENTS ONLY</p>
+              </div>
+            </div>
+            <!-- New Image -->
+            <div class="carousel-item">
+              <img src="./image/another.jpg" class="d-block w-100 rounded shadow" alt="New Uniform">
+              <div class="carousel-caption d-none d-md-block">
+                <h5>INTRAMURALS SHIRT</h5>
+                <p>EXCLUSIVE FOR CCD STUDENTS ONLY.</p>
               </div>
             </div>
           </div>
@@ -424,18 +450,17 @@
       </div>
     </section>
 
-<!-- ...existing code... -->
     <!-- Footer -->
     <footer class="bg-dark text-white py-4" id="footer">
       <div class="container text-center">
         <p class="mb-1">
           &copy; 2025 School Uniform Shop. All Rights Reserved.
         </p>
-        <p class="small">Contact: info@uniformshop.com | +123 456 7890</p>
+        <p class="small">Contact: merlinmoose0@gmail.com | +63 9155412966</p>
         <div>
-          <a href="#" class="text-white me-3">Facebook</a>
-          <a href="#" class="text-white me-3">Instagram</a>
-          <a href="#" class="text-white">Twitter</a>
+          <a href="https://web.facebook.com/CityCollegeofDavaoOfficial" class="text-white me-3" target="_blank">Facebook</a>
+          <a href="https://www.instagram.com/notarbuyes?igsh=MWN6N3hydHp6NWE4Yg%3D%3D&utm_source=qr" class="text-white me-3" target="_blank">Instagram</a>
+          <a href="https://x.com/" class="text-white" target="_blank">Twitter</a>
         </div>
       </div>
     </footer>
